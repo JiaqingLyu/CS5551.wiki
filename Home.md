@@ -1,3 +1,6 @@
+Cooperation : Jiaqing Lyu  Class ID: 14 Work area: HTML/CSS and JS
+              Mohit Sriram Tirumala Class ID: 24 Work area: API connection
+
 A.	Installation of Gitshell:
 ![](https://github.com/JiaqingLyu/CS5551/blob/master/screenshot/1.png?raw=true)
 ![](https://github.com/JiaqingLyu/CS5551/blob/master/screenshot/2.png)
